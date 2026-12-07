@@ -1,0 +1,45 @@
+{
+  "name": "folder-timeline",
+  "version": "1.0.0",
+  "description": "Frise chronologique verticale pour les pages de dossier Quartz",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./components": {
+      "types": "./dist/components/index.d.ts",
+      "import": "./dist/components/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup"
+  },
+  "quartz": {
+    "name": "folder-timeline",
+    "displayName": "Folder Timeline",
+    "category": "component",
+    "quartzVersion": ">=5.0.0",
+    "components": {
+      "FolderTimeline": {
+        "displayName": "Folder Timeline",
+        "description": "Frise chronologique verticale des notes datées d'un dossier",
+        "defaultPosition": "beforeBody",
+        "defaultPriority": 50
+      }
+    }
+  },
+  "peerDependencies": {
+    "preact": "^10.0.0"
+  },
+  "devDependencies": {
+    "@quartz-community/types": "latest",
+    "preact": "^10.24.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  }
+}
