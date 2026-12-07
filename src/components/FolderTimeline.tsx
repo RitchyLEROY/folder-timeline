@@ -253,6 +253,11 @@ const css = `
 .folder-timeline .timeline-undated {
   margin-top: 2rem;
 }
+.folder-timeline .timeline-end {
+  border: none;
+  border-top: 1px solid var(--lightgray);
+  margin: 2rem 0;
+}
 `
 
 export default (() => {
@@ -355,6 +360,8 @@ export default (() => {
             </ul>
           </div>
         )}
+
+        <hr class="timeline-end" />
       </div>
     )
   }
