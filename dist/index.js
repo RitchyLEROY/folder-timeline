@@ -190,6 +190,11 @@ var css = `
 .folder-timeline .timeline-undated {
   margin-top: 2rem;
 }
+.folder-timeline .timeline-end {
+  border: none;
+  border-top: 1px solid var(--lightgray);
+  margin: 2rem 0;
+}
 `;
 var FolderTimeline_default = (() => {
   const FolderTimeline = ({ fileData, allFiles }) => {
@@ -252,7 +257,8 @@ var FolderTimeline_default = (() => {
       undated.length > 0 && /* @__PURE__ */ jsxs("div", { class: "timeline-undated", children: [
         /* @__PURE__ */ jsx("h3", { children: "Undated" }),
         /* @__PURE__ */ jsx("ul", { children: undated.map((f) => /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsx("a", { href: relativeLink(slug, f.slug), class: "internal", children: f.frontmatter?.title }) })) })
-      ] })
+      ] }),
+      /* @__PURE__ */ jsx("hr", { class: "timeline-end" })
     ] });
   };
   FolderTimeline.css = css;
